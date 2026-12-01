@@ -84,7 +84,7 @@ function renderCards() {
     const vids = sumInPeriod(pl, state.period, "videos");
     const photos = sumInPeriod(pl, state.period, "photos");
     const comments = sumInPeriod(pl, state.period, "comments");
-    const views = latestValue(pl, "views");
+    const snaps = pl.snapshots || [];
 
     let deltaHtml = "";
     if (d !== null) {
@@ -97,10 +97,10 @@ function renderCards() {
     if (vids > 0) chips.push(`<span class="chip"><b>${fmt(vids)}</b> فيديو / ريل</span>`);
     if (photos > 0) chips.push(`<span class="chip"><b>${fmt(photos)}</b> بوست</span>`);
     if (comments > 0) chips.push(`<span class="chip"><b>${fmt(comments)}</b> تعليق</span>`);
-    if (views) chips.push(`<span class="chip"><b>${fmt(views.value)}</b> مشاهدة</span>`);
+    snaps.forEach(sn => chips.push(`<span class="chip">${sn.label}: <b>${fmt(sn.value)}</b> ${sn.unit || ""}</span>`));
 
-    const main = f ? f.value : (views ? views.value : null);
-    const label = f ? "متابع / مشترك" : "مشاهدات";
+    const main = f ? f.value : null;
+    const label = f ? "متابع / مشترك" : "المتابعين لسه مش متسجلين";
 
     const card = document.createElement("div");
     card.className = "card";
