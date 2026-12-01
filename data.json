@@ -71,14 +71,22 @@
           "comments": 10
         },
         "2026-12-01": {
-          "followers": 69,
-          "videos": 1
+          "followers": 80,
+          "videos": 2,
+          "photos": 0,
+          "comments": 0
         }
       },
       "snapshots": [
         {
-          "label": "مشاهدات الريلز (تبويب الريلز)",
-          "value": 18400,
+          "label": "أعلى ريل (ريتشات)",
+          "value": 11000,
+          "unit": "مشاهدة",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "ريل رشيد",
+          "value": 7500,
           "unit": "مشاهدة",
           "date": "2026-12-01"
         }
