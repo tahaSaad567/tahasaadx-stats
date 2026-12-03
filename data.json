@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "TahaSaadx",
   "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
   "platforms": [
@@ -19,6 +19,9 @@
         },
         "2026-12-02": {
           "followers": 210,
+          "videos": 1
+        },
+        "2026-12-03": {
           "videos": 1
         }
       },
@@ -60,6 +63,9 @@
         "2026-12-02": {
           "followers": 1494,
           "videos": 2
+        },
+        "2026-12-03": {
+          "videos": 1
         }
       },
       "snapshots": [
@@ -101,6 +107,10 @@
           "videos": 3,
           "photos": 0,
           "comments": 2
+        },
+        "2026-12-03": {
+          "videos": 1,
+          "comments": 4
         }
       },
       "snapshots": [
@@ -174,6 +184,9 @@
         },
         "2026-12-01": {
           "comments": 1
+        },
+        "2026-12-03": {
+          "texts": 1
         }
       }
     },
@@ -185,6 +198,9 @@
       "color": "#ff7a59",
       "daily": {
         "2026-11-30": {
+          "texts": 1
+        },
+        "2026-12-03": {
           "texts": 1
         }
       }
