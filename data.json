@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "TahaSaadx",
   "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
   "platforms": [
@@ -23,6 +23,9 @@
         },
         "2026-12-03": {
           "videos": 1
+        },
+        "2026-12-04": {
+          "followers": 210
         }
       },
       "snapshots": [
@@ -42,7 +45,7 @@
           "label": "آخر 28 يوم",
           "value": 13400,
           "unit": "مشاهدة",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         }
       ]
     },
@@ -66,6 +69,9 @@
         },
         "2026-12-03": {
           "videos": 1
+        },
+        "2026-12-04": {
+          "followers": 1497
         }
       },
       "snapshots": [
@@ -79,7 +85,7 @@
           "label": "آخر 28 يوم",
           "value": 9100,
           "unit": "مشاهدة",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         }
       ]
     },
@@ -110,7 +116,8 @@
         },
         "2026-12-03": {
           "videos": 1,
-          "comments": 4
+          "comments": 4,
+          "followers": 83
         }
       },
       "snapshots": [
