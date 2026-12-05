@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "brand": "TahaSaadx",
   "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
   "platforms": [
@@ -26,6 +26,10 @@
         },
         "2026-12-04": {
           "followers": 210
+        },
+        "2026-12-05": {
+          "followers": 211,
+          "videos": 1
         }
       },
       "snapshots": [
@@ -43,9 +47,9 @@
         },
         {
           "label": "آخر 28 يوم",
-          "value": 13700,
+          "value": 13800,
           "unit": "مشاهدة",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         }
       ]
     },
@@ -84,9 +88,9 @@
         },
         {
           "label": "آخر 28 يوم",
-          "value": 10400,
+          "value": 11600,
           "unit": "مشاهدة",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         }
       ]
     },
@@ -123,6 +127,10 @@
         "2026-12-04": {
           "comments": 2,
           "followers": 83
+        },
+        "2026-12-05": {
+          "photos": 3,
+          "comments": 6
         }
       },
       "snapshots": [
@@ -137,6 +145,12 @@
           "value": 7500,
           "unit": "مشاهدة",
           "date": "2026-12-01"
+        },
+        {
+          "label": "آخر 7 أيام (الصفحة)",
+          "value": 27287,
+          "unit": "مشاهدة",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -156,6 +170,9 @@
         },
         "2026-12-04": {
           "comments": 2
+        },
+        "2026-12-05": {
+          "comments": 1
         }
       },
       "snapshots": [
@@ -224,7 +241,10 @@
         "2026-12-03": {
           "texts": 1
         },
-        "2026-12-04": {}
+        "2026-12-04": {},
+        "2026-12-05": {
+          "comments": 1
+        }
       }
     },
     {
@@ -252,6 +272,9 @@
         },
         "2026-12-04": {
           "photos": 4
+        },
+        "2026-12-05": {
+          "photos": 1
         }
       }
     }
