@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TahaSaadx — إحصائيات المنصات</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">T</div>
+      <div>
+        <h1>إحصائيات TahaSaadx</h1>
+        <p class="sub">كل المنصات في مكان واحد — أرقام بس، من غير أي بيانات خاصة</p>
+      </div>
+    </div>
+    <div class="updated" id="updated"></div>
+  </header>
+
+  <div class="controls">
+    <div class="seg" id="period-seg">
+      <button data-period="7" class="active">أسبوع</button>
+      <button data-period="30">شهر</button>
+      <button data-period="365">سنة</button>
+    </div>
+    <div class="seg" id="metric-seg">
+      <button data-metric="videos" class="active">فيديوهات / ريلز</button>
+      <button data-metric="photos">صور وبوستات</button>
+      <button data-metric="comments">تعليقات</button>
+      <button data-metric="followers">متابعين</button>
+    </div>
+  </div>
+
+  <section class="cards" id="cards"></section>
+
+  <section class="chart-wrap">
+    <h2 id="chart-title"></h2>
+    <div class="chart-box" id="chart-box"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <footer>
+    <p>الأرقام بتتحدث يومياً · آخر تحديث: <span id="updated-foot"></span></p>
+    <p class="muted">الصفحة دي إحصائيات عامة فقط — مفيش فيها أي بيانات دخول أو معلومات خاصة.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
