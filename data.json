@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "brand": "TahaSaadx",
   "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
   "platforms": [
@@ -35,6 +35,9 @@
         "2026-12-10": {},
         "2026-12-11": {
           "videos": 2
+        },
+        "2026-12-13": {
+          "videos": 0
         }
       },
       "snapshots": [
@@ -100,7 +103,10 @@
         "2026-12-09": {
           "videos": 0
         },
-        "2026-12-10": {}
+        "2026-12-10": {},
+        "2026-12-13": {
+          "videos": 0
+        }
       },
       "snapshots": [
         {
@@ -193,6 +199,11 @@
           "photos": 3,
           "videos": 0,
           "comments": 6
+        },
+        "2026-12-13": {
+          "photos": 3,
+          "videos": 0,
+          "comments": 8
         }
       },
       "snapshots": [
@@ -212,7 +223,7 @@
           "label": "ستوريات",
           "value": 3,
           "unit": "ستوري",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "label": "ريل A (فيسبوك)",
@@ -260,6 +271,9 @@
         },
         "2026-12-12": {
           "comments": 1
+        },
+        "2026-12-13": {
+          "comments": 1
         }
       },
       "snapshots": []
@@ -287,6 +301,9 @@
         "2026-12-09": {},
         "2026-12-10": {},
         "2026-12-11": {
+          "texts": 1
+        },
+        "2026-12-13": {
           "texts": 1
         }
       },
@@ -321,6 +338,9 @@
         },
         "2026-12-12": {
           "comments": 2
+        },
+        "2026-12-13": {
+          "comments": 2
         }
       }
     },
@@ -352,6 +372,9 @@
           "comments": 1
         },
         "2026-12-12": {
+          "comments": 2
+        },
+        "2026-12-13": {
           "comments": 2
         }
       }
