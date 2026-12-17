@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -44,6 +44,9 @@
     },
     "2026-12-16": {
      "videos": 0
+    },
+    "2026-12-17": {
+     "videos": 1
     }
    },
    "snapshots": [
@@ -130,6 +133,42 @@
      "value": 18,
      "unit": "مشاهدة",
      "date": "2026-12-16"
+    },
+    {
+     "label": "شورت البحر",
+     "value": 41014,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
+    },
+    {
+     "label": "فيديو الخلية",
+     "value": 1,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
+    },
+    {
+     "label": "فيديو Nyos",
+     "value": 59,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
+    },
+    {
+     "label": "عمر المختار، الحلقة 1",
+     "value": 19,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
+    },
+    {
+     "label": "عمر المختار، الحلقة 2",
+     "value": 3,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
+    },
+    {
+     "label": "فيديو Algorithm",
+     "value": 154,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -172,6 +211,9 @@
     },
     "2026-12-16": {
      "videos": 0
+    },
+    "2026-12-17": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -186,6 +228,12 @@
      "value": 1579,
      "unit": "مشاهدة",
      "date": "2026-12-10"
+    },
+    {
+     "label": "فيديو ابن خلدون",
+     "value": 123,
+     "unit": "مشاهدة",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -285,7 +333,12 @@
     "2026-12-16": {
      "photos": 3,
      "videos": 0,
-     "comments": 3
+     "comments": 4
+    },
+    "2026-12-17": {
+     "photos": 3,
+     "videos": 0,
+     "comments": 2
     }
    },
    "snapshots": [
@@ -330,6 +383,12 @@
      "value": 3,
      "unit": "ستوري",
      "date": "2026-12-16"
+    },
+    {
+     "label": "ستوريات",
+     "value": 3,
+     "unit": "ستوري",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -376,6 +435,9 @@
      "comments": 1
     },
     "2026-12-16": {
+     "comments": 1
+    },
+    "2026-12-17": {
      "comments": 1
     }
    },
@@ -456,6 +518,9 @@
     },
     "2026-12-16": {
      "comments": 1
+    },
+    "2026-12-17": {
+     "comments": 1
     }
    }
   },
@@ -500,6 +565,9 @@
     },
     "2026-12-16": {
      "comments": 1
+    },
+    "2026-12-17": {
+     "comments": 1
     }
    }
   },
@@ -526,6 +594,9 @@
      "comments": 1
     },
     "2026-12-16": {
+     "comments": 1
+    },
+    "2026-12-17": {
      "comments": 1
     }
    }
@@ -558,6 +629,9 @@
      "comments": 1
     },
     "2026-12-16": {
+     "comments": 1
+    },
+    "2026-12-17": {
      "comments": 1
     }
    }
