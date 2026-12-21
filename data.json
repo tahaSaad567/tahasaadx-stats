@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20",
+ "updated_at": "2026-12-21",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -52,6 +52,9 @@
      "videos": 0
     },
     "2026-12-19": {
+     "videos": 1
+    },
+    "2026-12-20": {
      "videos": 1
     }
    },
@@ -205,6 +208,12 @@
      "value": 7,
      "unit": "مشاهدة",
      "date": "2026-12-18"
+    },
+    {
+     "label": "شورت الشيخ حازم",
+     "value": 462,
+     "unit": "مشاهدة",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -399,6 +408,9 @@
     "2026-12-20": {
      "photos": 3,
      "videos": 0
+    },
+    "2026-12-21": {
+     "photos": 3
     }
    },
    "snapshots": [
@@ -467,6 +479,12 @@
      "value": 3,
      "unit": "ستوري",
      "date": "2026-12-20"
+    },
+    {
+     "label": "ستوريات",
+     "value": 3,
+     "unit": "ستوري",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -525,6 +543,9 @@
      "comments": 1
     },
     "2026-12-20": {
+     "comments": 1
+    },
+    "2026-12-21": {
      "comments": 1
     }
    },
@@ -617,6 +638,9 @@
     },
     "2026-12-20": {
      "comments": 1
+    },
+    "2026-12-21": {
+     "comments": 1
     }
    }
   },
@@ -673,6 +697,9 @@
     },
     "2026-12-20": {
      "comments": 1
+    },
+    "2026-12-21": {
+     "comments": 2
     }
    }
   },
@@ -711,6 +738,9 @@
      "comments": 1
     },
     "2026-12-20": {
+     "comments": 1
+    },
+    "2026-12-21": {
      "comments": 1
     }
    }
