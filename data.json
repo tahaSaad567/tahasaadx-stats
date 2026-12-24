@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-24",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -56,6 +56,9 @@
     },
     "2026-12-20": {
      "videos": 1
+    },
+    "2026-12-24": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -265,6 +268,9 @@
     },
     "2026-12-20": {
      "videos": 1
+    },
+    "2026-12-24": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -419,6 +425,12 @@
     "2026-12-23": {
      "photos": 3,
      "videos": 0
+    },
+    "2026-12-24": {
+     "followers": 86,
+     "photos": 3,
+     "videos": 0,
+     "comments": 4
     }
    },
    "snapshots": [
@@ -505,6 +517,12 @@
      "value": 3,
      "unit": "ستوري",
      "date": "2026-12-23"
+    },
+    {
+     "label": "ستوريات",
+     "value": 3,
+     "unit": "ستوري",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -572,6 +590,9 @@
      "comments": 1
     },
     "2026-12-23": {
+     "comments": 1
+    },
+    "2026-12-24": {
      "comments": 1
     }
    },
@@ -673,6 +694,9 @@
     },
     "2026-12-23": {
      "comments": 1
+    },
+    "2026-12-24": {
+     "comments": 1
     }
    }
   },
@@ -738,6 +762,9 @@
     },
     "2026-12-23": {
      "comments": 2
+    },
+    "2026-12-24": {
+     "comments": 2
     }
    }
   },
@@ -785,6 +812,9 @@
      "comments": 1
     },
     "2026-12-23": {
+     "comments": 1
+    },
+    "2026-12-24": {
      "comments": 1
     }
    }
