@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24",
+ "updated_at": "2026-12-25",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -59,6 +59,9 @@
     },
     "2026-12-24": {
      "videos": 0
+    },
+    "2026-12-25": {
+     "videos": 1
     }
    },
    "snapshots": [
@@ -271,6 +274,9 @@
     },
     "2026-12-24": {
      "videos": 0
+    },
+    "2026-12-25": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -393,31 +399,42 @@
     },
     "2026-12-18": {
      "photos": 3,
-     "videos": 0
+     "videos": 0,
+     "comments": 3
     },
     "2026-12-19": {
      "photos": 3,
-     "videos": 1
+     "videos": 1,
+     "comments": 4
     },
     "2026-12-20": {
      "photos": 3,
-     "videos": 0
+     "videos": 0,
+     "comments": 6
     },
     "2026-12-21": {
-     "photos": 3
+     "photos": 3,
+     "comments": 5
     },
     "2026-12-22": {
      "photos": 3,
-     "videos": 0
+     "videos": 0,
+     "comments": 4
     },
     "2026-12-23": {
      "photos": 3,
-     "videos": 0
+     "videos": 0,
+     "comments": 2
     },
     "2026-12-24": {
      "photos": 3,
      "videos": 0,
      "comments": 4
+    },
+    "2026-12-25": {
+     "photos": 3,
+     "videos": 0,
+     "comments": 3
     }
    },
    "snapshots": [
@@ -510,6 +527,12 @@
      "value": 3,
      "unit": "ستوري",
      "date": "2026-12-24"
+    },
+    {
+     "label": "ستوريات",
+     "value": 3,
+     "unit": "ستوري",
+     "date": "2026-12-25"
     }
    ]
   },
@@ -581,6 +604,9 @@
     },
     "2026-12-24": {
      "comments": 1
+    },
+    "2026-12-25": {
+     "comments": 2
     }
    },
    "snapshots": []
@@ -684,6 +710,9 @@
     },
     "2026-12-24": {
      "comments": 1
+    },
+    "2026-12-25": {
+     "comments": 1
     }
    }
   },
@@ -752,6 +781,9 @@
     },
     "2026-12-24": {
      "comments": 2
+    },
+    "2026-12-25": {
+     "comments": 2
     }
    }
   },
@@ -803,6 +835,9 @@
     },
     "2026-12-24": {
      "comments": 1
+    },
+    "2026-12-25": {
+     "comments": 2
     }
    }
   },
