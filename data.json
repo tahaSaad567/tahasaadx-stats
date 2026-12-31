@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30",
+ "updated_at": "2026-12-31",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -73,6 +73,9 @@
      "videos": 0
     },
     "2026-12-30": {
+     "videos": 0
+    },
+    "2026-12-31": {
      "videos": 0
     }
    },
@@ -301,6 +304,9 @@
     },
     "2026-12-30": {
      "videos": 0
+    },
+    "2026-12-31": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -484,6 +490,11 @@
      "photos": 1,
      "videos": 0,
      "comments": 2
+    },
+    "2026-12-31": {
+     "photos": 1,
+     "videos": 0,
+     "comments": 5
     }
    },
    "snapshots": [
@@ -606,6 +617,12 @@
      "value": 0,
      "unit": "ستوري",
      "date": "2026-12-30"
+    },
+    {
+     "label": "ستوريات",
+     "value": 0,
+     "unit": "ستوري",
+     "date": "2026-12-31"
     }
    ]
   },
