@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31",
+ "updated_at": "2027-01-01",
  "brand": "TahaSaadx",
  "notes": "daily = publish counts and point-in-time followers only. snapshots = rolling, per-post or window metrics, never summed. A missing key means not collected.",
  "platforms": [
@@ -76,6 +76,9 @@
      "videos": 0
     },
     "2026-12-31": {
+     "videos": 0
+    },
+    "2027-01-01": {
      "videos": 0
     }
    },
@@ -307,6 +310,9 @@
     },
     "2026-12-31": {
      "videos": 0
+    },
+    "2027-01-01": {
+     "videos": 0
     }
    },
    "snapshots": [
@@ -495,6 +501,12 @@
      "photos": 1,
      "videos": 0,
      "comments": 5
+    },
+    "2027-01-01": {
+     "photos": 1,
+     "videos": 0,
+     "comments": 2,
+     "stories": 0
     }
    },
    "snapshots": [
